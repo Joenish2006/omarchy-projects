@@ -85,4 +85,4 @@ The order of your projects is saved in `~/.local/state/omarchy/joenish.projects/
 
 ## License
 
-MIT
+Research-only: free to use, copy and modify for non-commercial research and educational purposes. Commercial use or redistribution outside those terms needs written permission. See [LICENSE](LICENSE).
