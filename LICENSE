@@ -1,21 +1,39 @@
-MIT License
+Research-Only License
 
-Copyright (c) 2026 Joenish2006
+Copyright (c) 2026 Joenish2006. All rights reserved except as granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Grant. Permission is granted, free of charge, to any person obtaining a
+   copy of this software and associated files (the "Software") to use, copy
+   and modify the Software solely for non-commercial research and educational
+   purposes ("Research Use").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Restrictions. Without prior written permission from the copyright holder,
+   you may not:
+   a. use the Software, or any modified version of it, for any commercial
+      purpose, including in or with a product or service that is sold,
+      licensed, or offered for a fee, or that supports a commercial activity;
+   b. sell, sublicense, or rent the Software or any modified version of it;
+   c. distribute the Software or any modified version of it except for
+      Research Use, free of charge, and under the terms of this license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Attribution. Every copy or modified version of the Software, in whole or
+   in part, must keep this license and the copyright notice above. Modified
+   versions must state that they were modified.
+
+4. Publications. If you use the Software in research that leads to a
+   publication, please acknowledge it with a reference to
+   https://github.com/Joenish2006/omarchy-projects.
+
+5. Termination. Any use outside the terms of this license ends your rights
+   under it automatically.
+
+6. Other uses. For commercial or other uses not covered by this license,
+   contact the copyright holder through https://github.com/Joenish2006.
+
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
