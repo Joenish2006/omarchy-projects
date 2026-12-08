@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "joenish.projects",
+  "name": "Projects",
+  "version": "1.0.0",
+  "author": "Joenish2006",
+  "description": "Tracks project progress from PROGRESS.md checklists, with a reorderable list and checkable steps",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Projects",
+    "description": "Top project's phase and progress, with a popup of all projects",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

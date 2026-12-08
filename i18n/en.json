@@ -1,0 +1,21 @@
+{
+  "bar.done": "%1 done",
+  "tooltip.empty": "No PROGRESS.md found in %1",
+  "tooltip.next": "Next: %1",
+  "tooltip.stale": {
+    "one": "Untouched for %1 day",
+    "other": "Untouched for %1 days"
+  },
+  "notify.phaseDone": "Phase complete: %1",
+  "popup.title": "Projects",
+  "popup.empty": "Add a PROGRESS.md with - [ ] checkboxes to any folder in %1 to track it here.",
+  "popup.hint": "Click a name to see its steps · ▲▼ to reorder · middle-click to edit the file",
+  "row.phase": "%1 · %2/%3 tasks",
+  "row.allDone": "All phases complete",
+  "row.activeToday": "Active today",
+  "row.idle": {
+    "one": "Last active %1 day ago",
+    "other": "Last active %1 days ago"
+  },
+  "popup.more": "More (%1)"
+}
